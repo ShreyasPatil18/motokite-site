@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 32 32" role="img" aria-label="MotoKite">
+  <rect width="32" height="32" rx="7.4" fill="#202529"/>
+  <g transform="translate(4 4)">
+    <path d="M0 24 6.2 8.6 24 0Z" fill="#00ebd0"/>
+    <path d="M11.7 15.2 24 0 17.8 21.7Z" fill="#fff"/>
+  </g>
+</svg>
